@@ -18,9 +18,7 @@
     "pages": [
       {
         "group": "Getting Started",
-        "pages": [
-          "introduction"
-        ]
+        "pages": ["introduction"]
       },
       {
         "group": "Resources",
@@ -34,7 +32,8 @@
         "group": "Competition",
         "pages": [
           "competition/overview",
-          "competition/judging"
+          "competition/judging",
+          "competition/prizes"
         ]
       }
     ]
