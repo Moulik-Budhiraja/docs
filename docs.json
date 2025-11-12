@@ -29,6 +29,16 @@
         ]
       },
       {
+        "group": "Event",
+        "pages": [
+          "event/safety",
+          "event/overnight",
+          "event/preparation",
+          "event/venue",
+          "event/food"
+        ]
+      },
+      {
         "group": "Competition",
         "pages": [
           "competition/overview",
