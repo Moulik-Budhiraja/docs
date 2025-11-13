@@ -35,7 +35,9 @@
           "event/overnight",
           "event/preparation",
           "event/venue",
-          "event/food"
+          "event/food",
+          "event/overnight-stay",
+          "event/getting-prepared"
         ]
       },
       {
