@@ -18,7 +18,9 @@
     "pages": [
       {
         "group": "Getting Started",
-        "pages": ["introduction"]
+        "pages": [
+          "introduction"
+        ]
       },
       {
         "group": "Resources",
@@ -26,6 +28,16 @@
           "resources/discord",
           "resources/dashboard",
           "resources/support"
+        ]
+      },
+      {
+        "group": "Platform",
+        "pages": [
+          "platform/overview",
+          "platform/development",
+          "platform/deployment",
+          "platform/games",
+          "platform/support"
         ]
       },
       {
