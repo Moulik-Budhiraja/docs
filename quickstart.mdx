@@ -11,12 +11,41 @@ Get started with ChessHacks in just a few steps.
 
 - Basic programming knowledge
 - Understanding of chess rules
-- GitHub account
 
-## Steps
+## Create Your First Bot
 
-1. Clone the starter bot template
-2. Implement your bot logic
-3. Test locally
-4. Deploy to ChessHacks platform
-5. Watch your bot compete!
+```bash
+npx chesshacks create
+```
+
+This scaffolds a complete project with a starter bot and local testing tools.
+
+## Setup & Run
+
+1. **Install dependencies:**
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+cd devtools && npm install
+```
+
+2. **Configure environment:**
+
+Copy `.env.template` to `.env.local` and set your Python path.
+
+3. **Start development server:**
+
+```bash
+cd devtools
+npm run dev
+```
+
+Open `http://localhost:3000` to test your bot!
+
+## Next Steps
+
+- Read the [Development Guide](/platform/development) for detailed workflow
+- Learn about [deployment](/platform/deployment) when you're ready
+- Join [Discord](/resources/discord) to connect with other participants
